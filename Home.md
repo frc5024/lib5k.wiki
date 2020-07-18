@@ -13,3 +13,9 @@ Lib5K is now a team project, and is available for other teams to use in their co
 Lib5K is designed around extreme modularity. This comes from the way Raider Robotics functions. Our team is constantly prototyping and swapping out robot components with newer and better revisions. This requires our software to be flexible to the point that we can switch an entire system from using CTRE motor controllers and limit switches, to using REVRobotics motor controllers and rangefinders in 15 minutes between matches at an event.
 
 Along with the modularity of Lib5K, we have a custom simulation environment, where every device is automatically simulated in the background. This way, our developers don't have to worry about setting up the robot simulation environment. It just \*happens\*. Our simulation tools also have built in interpolation, so we can do things like: estimating the robot's pose from two motor outputs. (We use this to accurately test our autonomous paths in our simulator without needing a robot)
+
+Lib5K has, and will always be open source, so if you see one of our robots do something cool, you can come and take a look at the code that powers it (and even use it for yourself).
+
+## Awards
+
+So far, Lib5K has helped us win multiple *Innovation in Control* awards at district events.
