@@ -1,0 +1,1 @@
+*Lib5K is developed an supported by FRC Team [5024](https://thebluealliance.com/team/5024)*
