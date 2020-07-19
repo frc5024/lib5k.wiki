@@ -15,6 +15,8 @@ Where `X` and `Y` are 2-dimensional coordinates in meters, and `θ` is a heading
 
 When working with coordinates, we always assume that during autonomous, our robot starts in the red alliance's side of the field above.
 
+All poses are written in code using WPILib's [Pose2D](https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/geometry/Pose2d.html) object.
+
 ## Benefits of placing 0y in the field centre
 
 In FRC games like [PowerUP](https://en.wikipedia.org/wiki/FIRST_Power_Up) and [DeepSpace](https://en.wikipedia.org/wiki/Destination:_Deep_Space), the field is perfectly mirrored, so we only need to write and test autonomous paths for one side of the field, and we can multiply `Y` and `θ` by `-1` to use the paths on the opposite side.
