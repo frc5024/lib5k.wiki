@@ -38,6 +38,8 @@ dependencies {
 }
 ```
 
+Open up `.gitignore` file, and if there is a line that says `*.jar`, remove it.
+
 ## Download all vendor configuration files
 
 Create a folder (if not already created) in the repo root called `vendordeps`. 
