@@ -23,7 +23,7 @@ Now that a repo is created, clone it, and use the WPILib VSCode extension to [cr
 *If you are needing to use a custom version of Lib5K, or use some un-released features, follow the [compiling Lib5K from source]() guide, and use the files in the `_release` folder instead of downloading from GitHub*
 
 You will need to got to the [latest release](https://github.com/frc5024/lib5k/releases/latest) of Lib5K, and download the following files:
- - `lib5k-bundle-<version>-monolithic.jar`
+ - `lib5k-<version>-all.jar`
  - Any file ending in `.py`
 
 Create two folders in the root of the robot project repo named `libs` and `scripts`. Put the `.jar` file in `libs` and the `.py` files in `scripts`.
