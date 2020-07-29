@@ -19,3 +19,7 @@ Lib5K has, and will always be open source, so if you see one of our robots do so
 ## Awards
 
 So far, Lib5K has helped us win multiple *Innovation in Control* awards at district events.
+
+## Usage examples
+
+If you are looking for example code, take a look at the [examples](https://github.com/frc5024/lib5k/tree/master/examples) folder.
