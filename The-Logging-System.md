@@ -161,3 +161,5 @@ If we didn't do this session system, the team member would have had to spend a l
 In order to make use of the logging functionality, all robots must have 1 USB drive plugged into one of the RoboRIO's USB ports. The FileManagement software will automatically find the USB and create a "sessions" folder in it to store all session info. If two USBs are found, the one mounted at `/media/sda1` will be used. For information on UNIX filepaths and mounting, see [here](https://linuxize.com/post/how-to-mount-and-unmount-file-systems-in-linux/). (The RoboRIO will automatically mount any attached USB when it boots)
 
 ## Downloading logs after a game
+
+Downloading logs is really simple. All you need to do is: turn off the robot, unplug the USB, download the `sessions` folder to your computer, then plug the USB pack in to the robot. Generally, we like checking the sessions folder into git, and publishing it on GitHub about once every few days. This way, we can easily share logs with eachother, and pull them up on our phones for reference.
