@@ -2,7 +2,43 @@ When developing control system code, it is very important to keep logs of everyt
 
 ## Key features of the Lib5K logger
 
+The Lib5K logger (RobotLogger) is designed around the idea of caching and bursting data. The logger runs in its own thread at 20hz, and will cache all logs printed between periods, then bust print them to NetConsole and to the robot's session logs.
+
+The main reason we log this way instead of just using something like [log4j](https://logging.apache.org/log4j/2.x/) or print statements is: we try to never block the main thread with IO that is not absolutely critical to gameplay. Also, if for some reason, the logger crashes, it won't take out the main thread, so gameplay can continue without interruption.
+
 ## Producing logs from your code
+
+To write a log from your code, you just need to call one function:
+
+```java
+RobotLogger.getInstance().log("This is my log message");
+```
+
+If you are looking for a little extra functionality, the following methods are also available. To log some data, combine the log method with [`String.format`]():
+
+```java
+RobotLogger.getInstance().log(String.format("I am a %d programmer", 1337));
+```
+
+To skip the logging cache, use the following. Only ever do this if logging from the Robot constructor. Everything else should use the cache.
+
+```java
+RobotLogger.getInstance().log("This is my really important log message", Level.kRobot);
+```
+
+These are the available log levels:
+
+```java
+
+// Standard log levels
+RobotLogger.getInstance().log("This is my debug message", Level.kDebug);
+RobotLogger.getInstance().log("This is my info message", Level.kInfo);
+RobotLogger.getInstance().log("This is my warning message", Level.kWarning);
+
+// Log levels for special uses (mostly used internally in Lib5K)
+RobotLogger.getInstance().log("This is my non-cached message", Level.kRobot);
+RobotLogger.getInstance().log("This is my critical library message", Level.kLibrary);
+```
 
 ## Analyzing logs in real time
 
