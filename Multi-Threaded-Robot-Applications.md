@@ -30,3 +30,7 @@ Along with these, Lib5k introduces more threads through some library features:
 [Notifiers](https://github.com/wpilibsuite/allwpilib/blob/a6a71f8c76d457a65b142d999dc0d6509254ae0d/hal/src/main/native/athena/Notifier.cpp) are interrupt-driven threads that run at precisely-timed intervals. These threads are run by the RoboRIO FPGA's internal clock.
 
 When running on-robot, a notifier is a reliable way to have a task run at an exact interval, but when run in a simulation, then timing will rely on a simulated FPGA, which is less accurate. This is why Lib5k handles all mathematical calculations with an extra `dt` value, that scales the result based on the reliability of the notifier.
+
+## The scheduler
+
+The main robot tasks are running in a time-shared main thread. The model of this thread is: every scheduled task gets to run one iteration per 20ms. This is where Commands and Subsystems run.
